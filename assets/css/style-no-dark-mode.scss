@@ -699,3 +699,12 @@ footer {
   background: var(--panel-bg);
 }
 .cv-fallback { color: var(--muted); }
+
+/* Journal name as a small spaced-out caps label, so it stands apart from the authors */
+.publications ol.bibliography li .pub-journal a {
+  color: var(--muted);
+  font-size: 0.78em;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
