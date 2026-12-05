@@ -11,7 +11,7 @@ I am an Analyst in the Chief Economist unit at the Directorate General for Emplo
 
 Alongside, I am an affiliated with the Economics Department at the [University of Antwerp](https://www.uantwerpen.be/en/research-groups/economics/). My academic work uses search and matching models to study the labor market, exploring questions such as how workers and firms value different aspects of jobs or what motivates people to adopt AI at the workplace.
 
-I hold a [PhD]({{ site.doctoral_thesis_link }}) in Economics from [KU Leuven](https://feb.kuleuven.be/research/economics), funded by a Research Fellowship from the [Research Foundation Flanders](https://www.fwo.be/en/) (FWO), which included a research visit at the Institute for Applied Microeconomics (IAME) at the [University of Bonn](https://www.uni-bonn.de/en/university/university). Further information can be found on my [CV]({{ site.cv_link }}).
+I hold a [PhD]({{ site.doctoral_thesis_link }}) in Economics from [KU Leuven](https://feb.kuleuven.be/research/economics), funded by a Research Fellowship from the [Research Foundation Flanders](https://www.fwo.be/en/) (FWO), which included a research visit at the Institute for Applied Microeconomics (IAME) at the [University of Bonn](https://www.uni-bonn.de/en/university/university). Further information can be found on my [CV](./cv.html).
 
 {% include_relative _includes/workingpapers.md %}
 
